@@ -115,8 +115,10 @@ function App() {
           <div className="section-kicker">01 / UM POUCO SOBRE NÓS</div>
           <div className="intro-content">
             <h2>Seu negócio tem uma história. <span>Vamos criar o espaço digital para contá-la.</span></h2>
-            <div className="intro-side"><p>A WebBloom é um estúdio independente de criação e desenvolvimento web. Unimos tecnologia, cuidado visual e criatividade para construir experiências digitais funcionais e cheias de personalidade.</p><a className="round-link" href="#contato" aria-label="Entre em contato"><ArrowUpRight /></a></div>
-          </div>
+            <div className="intro-side"><p>A Wally Studio é um estúdio independente de criação e desenvolvimento web. Unimos tecnologia, cuidado visual e criatividade para construir experiências digitais funcionais e cheias de personalidade.</p>
+            </div>
+            </div> 
+
           <div className="values-row"><span>✳ Criatividade</span><span>✳ Funcionalidade</span><span>✳ Proximidade</span><span>✳ Evolução</span></div>
         </section>
 
