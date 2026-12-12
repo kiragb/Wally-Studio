@@ -87,14 +87,15 @@ function App() {
       </header>
 
       <main>
-        <section className="hero section-wrap" id="inicio">
+        <section className="hero-section space-theme" id="inicio">
+          <div className="hero section-wrap">
           <div className="hero-copy">
             <div className="eyebrow"><span className="eyebrow-dot" /> ESTÚDIO CRIATIVO DIGITAL</div>
             <h1>Ideias incríveis merecem uma <span className="gradient-text">presença digital.</span></h1>
             <p className="hero-lead">Criamos sites e experiências digitais que dão vida às suas ideias e aproximam sua marca das pessoas.</p>
             <div className="hero-actions">
               <a className="button button-primary" href="#contato">Quero tirar minha ideia do papel <ArrowUpRight size={18} /></a>
-              <a className="text-link" href="#projetos">Explorar projetos <ArrowDownRight size={17} /></a>
+              <a className="button text-link" href="#projetos">Explorar projetos <ArrowDownRight size={17} /></a>
             </div>
             <div className="hero-note"><span className="note-avatars"><b>W</b><b>✳</b><b>✦</b></span><span>Design com intenção. Tecnologia com criatividade.</span></div>
           </div>
@@ -102,11 +103,12 @@ function App() {
             <div className="art-orbit orbit-one"></div><div className="art-orbit orbit-two"></div>
             <div className="art-card art-card-back"><span>IDEIAS EM MOVIMENTO</span><div className="mini-bars"><i></i><i></i><i></i><i></i><i></i></div></div>
             <div className="art-flower">✿</div>
-            <div className="art-card art-card-front"><div className="art-card-top"><span>WEBBLOOM®</span><span>✳</span></div><div className="art-big-type">Make<br/><em>it bloom.</em></div><div className="art-card-bottom"><span>CRIATIVIDADE DIGITAL</span><ArrowUpRight size={19}/></div></div>
+            <div className="art-card art-card-front"><div className="art-card-top"><span>WALLY STUDIO®</span><span>✳</span></div><div className="art-big-type">Faça<br/><em>Florescer.</em></div><div className="art-card-bottom"><span>CRIATIVIDADE DIGITAL</span><ArrowUpRight size={19}/></div></div>
             <div className="floating-pill pill-top"><Sparkles size={15}/> Feito para florescer</div>
             <div className="floating-pill pill-bottom"><span className="pill-dot"></span> Ideias + tecnologia</div>
           </div>
           <a className="scroll-cue" href="#sobre"><span></span> ROLE PARA DESCOBRIR</a>
+          </div>
         </section>
 
         <section className="intro section-wrap" id="sobre">
@@ -168,3 +170,5 @@ function App() {
 }
 
 export default App
+
+

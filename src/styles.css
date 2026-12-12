@@ -56,21 +56,22 @@ button,input,textarea,select{font:inherit}
                                                                 font-size:13px;
                                                                 cursor:pointer;
                                                                 transition:.2s}.button:hover{transform:translateY(-3px);
-                                                                    box-shadow:0 12px 25px #7655e833}.button-primary{background:var(--purple);
-                                                                        color:white}.text-link{font-size:13px;
+                                                                    box-shadow:0 12px 25px #7655e833}.button-primary{background:var(--ink);
+                                                                        color:white}.text-link{background:var(--purple);font-size:13px;
                                                                             font-weight:700;display:flex;align-items:center;
                                                                             gap:6px}.hero-note{display:flex;align-items:center;
-                                                                                gap:13px;margin-top:55px;font-size:11px;color:var(--muted)}.note-avatars{display:flex;
-                                                                                    padding-left:4px}.note-avatars b{width:27px;height:27px;border-radius:50%;
+                                                                                gap:13px;margin-top:55px;font-size:18px;color:var(--muted)}.note-avatars{display:flex;
+                                                                                    padding-left:4px}.note-avatars b{width:47px;height:47px;border-radius:50%;
                                                                                         display:grid;place-items:center;
                                                                                         margin-left:-4px;
-                                                                                        border:2px solid #fbf9ff;
-                                                                                        background:#f8c6d8;color:#6942a7;
-                                                                                        font-size:11px}.note-avatars b:nth-child(2){background:#d7cdfd}.note-avatars b:nth-child(3){background:#ffd6ae}.hero-art{height:460px;
+                                                                                        border:2px solid #1a0a75;
+                                                                                        background:#2d17bb;color:#ffffff;
+                                                                                        font-size:21px}.note-avatars b:nth-child(2){background:#418d0c}.note-avatars b:nth-child(3){background:#c76b0f}
+                                                                                        .hero-art{height:460px;
                                                                                             position:relative;
                                                                                             display:grid;
                                                                                             place-items:center}.art-orbit{position:absolute;
-                                                                                                border:1px solid #e8dff8;
+                                                                                                border:2px solid #cd561f;
                                                                                                 border-radius:50%;
                                                                                                 transform:rotate(-25deg)}.orbit-one{width:440px;height:330px}.orbit-two{width:370px;
                                                                                                     height:470px;transform:rotate(38deg)}.art-card{position:absolute;
@@ -97,7 +98,7 @@ button,input,textarea,select{font:inherit}
                                                                                                                                             font-size:9px;letter-spacing:1.8px;font-weight:700}.art-card-top span:last-child{font-size:24px}.art-big-type{font:800 48px/1.02 Manrope;
                                                                                                                                                 letter-spacing:-3px}.art-big-type em{font-family:Georgia,serif;
                                                                                                                                                     font-weight:400;
-                                                                                                                                                    color:#ffd1a7}.art-card-bottom{border-top:1px solid #ffffff55;padding-top:15px}
+                                                                                                                                                    color:#a57f0d}.art-card-bottom{border-top:1px solid #ffffff55;padding-top:15px}
                                                                                                                                                     .art-flower{position:absolute;
                                                                                                                                                         z-index:2;
                                                                                                                                                         font-size:100px;
@@ -117,12 +118,13 @@ button,input,textarea,select{font:inherit}
                                                                                                                                                                             display:flex;
                                                                                                                                                                             align-items:center;
                                                                                                                                                                             gap:10px;
-                                                                                                                                                                            font-size:9px;
+                                                                                                                                                                            font-size:15px;
                                                                                                                                                                             letter-spacing:1.5px;
-                                                                                                                                                                            color:#e6e2ec;
-                                                                                                                                                                            font-weight:700}.scroll-cue 
-                                                                                                                                                                            span{width:30px;height:1px;background:var(--pink)}.intro
-                                                                                                                                                                            {padding-top:105px;padding-bottom:95px;border-top:1px solid var(--line)}.intro-content{display:grid;grid-template-columns:1.2fr .8fr;gap:80px;align-items:end;margin-top:25px}.intro 
+                                                                                                                                                                            color:#2b4f2d;
+                                                                                                                                                                            font-weight:700}
+                                                                                                                                                                            .scroll-cue span{width:30px;height:5px;background:var(--pink)}.intro
+                                                                                                                                                                            {padding-top:105px;padding-bottom:95px;border-top:1px solid var(--line)}
+                                                                                                                                                                            .intro-content{display:grid;grid-template-columns:1.2fr .8fr;gap:80px;align-items:end;margin-top:25px}.intro 
                                                                                                                                                                             h2,.section-heading h2,.process h2,.contact h2{
                                                                                                                                                                                 font:800 clamp(32px,4vw,48px)/1.18 Manrope;letter-spacing:-2px;margin:0}.intro 
                                                                                                                                                                                 h2 span,.section-heading h2 span,.process h2 span,.contact h2 
@@ -386,4 +388,90 @@ button,input,textarea,select{font:inherit}
 @keyframes orbitar {
   0%, 100% { translate: 0 0; }
   50% { translate: 0 12px; }
+}
+
+
+
+/* =====================================
+   CENÁRIO ESPACIAL - INÍCIO
+===================================== */
+
+.hero-section {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  isolation: isolate;
+  background:
+    radial-gradient(ellipse at 75% 45%, #34205f 0%, transparent 48%),
+    radial-gradient(ellipse at 15% 90%, #173b65 0%, transparent 45%),
+    linear-gradient(135deg, #090b20, #17112f 55%, #080d22);
+}
+
+/* Camada de estrelas */
+.hero-section::before {
+  content: "";
+  position: absolute;
+  inset: -100px;
+  z-index: -1;
+  pointer-events: none;
+  background-image:
+    radial-gradient(2px 2px at 20px 30px, #fff, transparent),
+    radial-gradient(1px 1px at 90px 80px, #fff, transparent),
+    radial-gradient(2px 2px at 160px 140px, #d9d5ff, transparent),
+    radial-gradient(1px 1px at 230px 50px, #fff, transparent),
+    radial-gradient(2px 2px at 300px 180px, #ffe5a8, transparent),
+    radial-gradient(1px 1px at 370px 100px, #fff, transparent);
+  background-size: 400px 240px;
+  opacity: .8;
+  animation: estrelasMovimento 35s linear infinite;
+}
+
+/* Nebulosa suave */
+.hero-section::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 80% 30%, #8b4ad333, transparent 35%),
+    radial-gradient(ellipse at 35% 80%, #2e9ab522, transparent 40%);
+  animation: nebulosa 12s ease-in-out infinite alternate;
+}
+
+@keyframes estrelasMovimento {
+  from { background-position: 0 0; }
+  to { background-position: 400px 240px; }
+}
+
+@keyframes nebulosa {
+  from { opacity: .5; transform: scale(1); }
+  to { opacity: 1; transform: scale(1.12); }
+}
+
+/* Texto claro para o fundo escuro */
+.hero-section .eyebrow,
+.hero-section .hero h1 {
+  color: #fff;
+}
+
+.hero-section .hero-lead,
+.hero-section .hero-note,
+.hero-section .text-link,
+.hero-section .scroll-cue {
+  color: #e4e0f5;
+}
+
+.hero-section .eyebrow-dot {
+  box-shadow: 0 0 15px #ffc66b;
+}
+
+.hero-section .hero {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-section .hero-art {
+  position: relative;
+  z-index: 1;
 }
