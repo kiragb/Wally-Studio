@@ -99,7 +99,7 @@ function App() {
             </div>
             <div className="hero-note"><span className="note-avatars"><b>W</b><b>✳</b><b>✦</b></span><span>Design com intenção. Tecnologia com criatividade.</span></div>
           </div>
-          <div className="hero-art" aria-label="Composição abstrata colorida da WebBloom">
+          <div className="hero-art" aria-label="Composição abstrata colorida da Wally Studio">
             <div className="art-orbit orbit-one"></div><div className="art-orbit orbit-two"></div>
             <div className="art-card art-card-back"><span>IDEIAS EM MOVIMENTO</span><div className="mini-bars"><i></i><i></i><i></i><i></i><i></i></div></div>
             <div className="art-flower">✿</div>
@@ -136,7 +136,7 @@ function App() {
           <div className="section-heading"><div><div className="section-kicker">03 / PROJETOS SELECIONADOS</div><h2>Ideias que ganharam <span>forma.</span></h2></div><p>Uma seleção de projetos e conceitos que mostram um pouco do nosso universo criativo.</p></div>
           <div className="project-list">
             {projects.map(project => <article className="project-item" key={project.number}>
-              <div className={`project-visual ${project.style}`}><span className="project-visual-label">WEBBLOOM / CONCEPT</span><div className="project-symbol">{project.symbol}</div><div className="project-visual-name">{project.name}</div><span className="project-visual-bottom">EXPERIÊNCIAS DIGITAIS ✳</span></div>
+              <div className={`project-visual ${project.style}`}><span className="project-visual-label">WALLYSTUDIO / CONCEPT</span><div className="project-symbol">{project.symbol}</div><div className="project-visual-name">{project.name}</div><span className="project-visual-bottom">EXPERIÊNCIAS DIGITAIS ✳</span></div>
               <div className="project-info"><div className="project-meta"><span>{project.number} — {project.type}</span><ArrowUpRight size={19}/></div><h3>{project.name}</h3><p>{project.description}</p><div className="tag-list">{project.tags.map(tag => <span key={tag}>{tag}</span>)}</div></div>
             </article>)}
           </div>
@@ -150,7 +150,7 @@ function App() {
 
         <section className="contact section-wrap" id="contato">
           <div className="contact-copy"><div className="section-kicker">05 / VAMOS CONVERSAR?</div><h2>Sua próxima ideia pode <span>começar aqui.</span></h2><p>Conte um pouquinho sobre o que você está imaginando. Vamos pensar juntos em como transformar isso em uma experiência digital.</p>
-            <div className="contact-links"><a href={`https://wa.me/${WHATSAPP}`} target="_blank" rel="noreferrer"><MessageCircle size={18}/> WhatsApp <ArrowUpRight size={15}/></a><a href={INSTAGRAM} target="_blank" rel="noreferrer"><Instagram size={18}/> Instagram <ArrowUpRight size={15}/></a><a href="mailto:oi@webbloom.com.br"><Mail size={18}/> E-mail <ArrowUpRight size={15}/></a></div>
+            <div className="contact-links"><a href={`https://wa.me/${WHATSAPP}`} target="_blank" rel="noreferrer"><MessageCircle size={18}/> WhatsApp <ArrowUpRight size={15}/></a><a href={INSTAGRAM} target="_blank" rel="noreferrer"><Instagram size={18}/> Instagram <ArrowUpRight size={15}/></a><a href="mailto:oi@wallystudio.br"><Mail size={18}/> E-mail <ArrowUpRight size={15}/></a></div>
           </div>
           <form className="contact-form" onSubmit={sendWhatsApp}>
             <h3>Vamos tirar sua ideia do papel?</h3><p>Preencha o formulário e continue a conversa pelo WhatsApp.</p>
@@ -166,11 +166,11 @@ function App() {
         </section>
       </main>
 
-      <footer className="footer"><a className="brand footer-brand" href="#inicio"><span className="brand-mark"><Flower2 size={21}/></span><span>web<span>bloom</span><i>.</i></span></a><p>Ideias incríveis merecem uma presença digital.</p><span>© {new Date().getFullYear()} WebBloom. Feito com criatividade.</span><a className="back-top" href="#inicio">Voltar ao topo ↑</a></footer>
+      <footer className="footer"><a className="brand footer-brand" href="#inicio"><span className="brand-mark"><Flower2 size={21}/></span><span>Wally<span>Studio</span><i>.</i></span></a><p>Ideias incríveis merecem uma presença digital.</p><span>© {new Date().getFullYear()} wallystudio. Feito com criatividade.</span><a className="back-top" href="#inicio">Voltar ao topo ↑</a></footer>
     </>
   )
 }
 
-export default App
+export default App 
 
 
