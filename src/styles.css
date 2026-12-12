@@ -20,12 +20,9 @@ button,input,textarea,select{font:inherit}
         sans-serif;
         letter-spacing:-1.4px}.brand>span:last-child>span{color:var(--ink)}.brand i{color:var(--pink);font-style:normal}.brand-mark
         {display:grid;place-items:center;
-                width:36px;height:36px;
-                border-radius:12px;
-                background:#eee8ff;
-                color:var(--ink)}.nav{display:flex;
+                width:236px;height:136px;}.nav{display:flex;
                     align-items:center;gap:34px;
-                    font-size:13px;
+                    font-size:20px;
                     font-weight:700}.nav>a:not(.nav-cta){color:#3a5f0b }.nav>a:hover{color:var(--purple)}.nav-cta{display:flex;
                         align-items:center;
                         gap:8px;padding:12px 17px;
@@ -137,8 +134,38 @@ button,input,textarea,select{font:inherit}
                                                                                                                                                                                         .services{padding:95px 0}.section-heading{display:flex;align-items:end;justify-content:space-between;gap:40px;margin-bottom:45px}
                                                                                                                                                                                         .section-heading h2{margin-top:18px}.section-heading>p{max-width:330px}
                                                                                                                                                                                         .service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
-                                                                                                                                                                                        .service-card{position:relative;background:white;border:1px solid var(--line);border-radius:17px;padding:25px 22px 22px;min-height:240px;transition:.25s}
-                                                                                                                                                                                        .service-card:hover{transform:translateY(-6px);box-shadow:0 18px 40px #40305b12}
+
+
+
+/* CARDS DE SERVIÇOS FLUTUANDO */
+.service-card {
+  animation: floating 3s ease-in-out infinite !important;
+  will-change: transform;
+}
+
+.service-card:nth-child(2) {
+  animation-delay: 0.5s !important;
+}
+
+.service-card:nth-child(3) {
+  animation-delay: 1s !important;
+}
+
+.service-card:nth-child(4) {
+  animation-delay: 1.5s !important;
+}
+
+@keyframes floating {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+
+
                                                                                                                                                                                         .service-icon{width:45px;height:45px;border-radius:14px;display:grid;place-items:center;color:#7655e8;background:#eee8ff}
                                                                                                                                                                                         .icon-1{background:#ffe8f0;color:#df6397}
                                                                                                                                                                                         .icon-2{background:#fff0df;color:#e98d45}
@@ -194,6 +221,40 @@ button,input,textarea,select{font:inherit}
                                                                                                                                                                                         .footer-brand .brand-mark{width:30px;height:30px}
                                                                                                                                                                                         .footer p,.footer>span,.back-top{font-size:10px;color:#8d879a}
                                                                                                                                                                                         .back-top{font-weight:700; color:var(--purple)}
+
+
+
+
+
+
+
+
+/* CARDS DOS PROJETOS FLUTUANDO */
+.project-visual {
+  animation: projectFloating 4s ease-in-out infinite !important;
+  will-change: transform;
+}
+
+.project-item:nth-child(2) .project-visual {
+  animation-delay: 0.8s;
+}
+
+.project-item:nth-child(3) .project-visual {
+  animation-delay: 1.6s;
+}
+
+@keyframes projectFloating {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+
+
+
 @media(max-width:850px)
 {.hero{grid-template-columns:1fr;padding-top:75px}
 .hero-copy{max-width:650px}
@@ -250,3 +311,79 @@ button,input,textarea,select{font:inherit}
 .hero h1{font-size:41px}
 .hero-art{margin-left:-15px;margin-right:-15px;transform:scale(.78)}
 .footer>span{max-width:190px}}
+
+
+/*body {
+  animation: testeMovimento 2s infinite alternate ease-in-out;
+}
+
+@keyframes testeMovimento {
+  from {
+    background-color: #fbf9ff;
+  }
+  to {
+    background-color: #9ce0b0;
+  }
+}*/
+
+
+
+/* Cartão roxo da frente */
+.art-card-front {
+  animation: flutuarFrente 5s ease-in-out infinite;
+}
+
+/* Cartão verde de trás */
+.art-card-back {
+  animation: flutuarTras 6s ease-in-out infinite;
+}
+
+/* Flor vermelha */
+.art-flower {
+  animation: girarFlor 7s ease-in-out infinite;
+}
+
+/* Etiquetas marrons */
+.floating-pill {
+  animation: flutuarEtiqueta 4s ease-in-out infinite;
+}
+
+.pill-bottom {
+  animation-delay: 2s;
+}
+
+/* Círculos decorativos */
+.orbit-one {
+  animation: orbitar 9s ease-in-out infinite;
+}
+
+.orbit-two {
+  animation: orbitar 11s ease-in-out infinite reverse;
+}
+
+/* MOVIMENTOS */
+
+@keyframes flutuarFrente {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 -15px; }
+}
+
+@keyframes flutuarTras {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 18px; }
+}
+
+@keyframes girarFlor {
+  0%, 100% { translate: 0 0; rotate: 0deg; }
+  50% { translate: 0 -12px; rotate: 12deg; }
+}
+
+@keyframes flutuarEtiqueta {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 -10px; }
+}
+
+@keyframes orbitar {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 12px; }
+}

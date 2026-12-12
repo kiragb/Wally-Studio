@@ -67,13 +67,13 @@ function App() {
     event.currentTarget.reset()
   }
 
+
+
   return (
     <>
       <header className="header">
-        <a className="brand" href="#inicio" aria-label="WebBloom - início" onClick={() => setMenuOpen(false)}>
-          <span className="brand-mark"><Flower2 size={23} strokeWidth={2.4} /></span>
-          <span>web<span>bloom</span><i>.</i></span>
-        </a>
+        <a className="brand" href="#inicio" aria-label="Wally Studio - início" onClick={() => setMenuOpen(false)}>
+        <img src="src\assets\logo_deitada.png" alt="Logo Wally Studio" className="brand-mark" />        </a>
         <button className="menu-toggle" aria-label="Abrir menu" onClick={() => setMenuOpen(!menuOpen)}>
           {menuOpen ? <X /> : <Menu />}
         </button>
