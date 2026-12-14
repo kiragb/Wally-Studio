@@ -74,21 +74,18 @@ select {
 .brand {
   display: flex;
   align-items: center;
-  gap: 9px;
-  font: 800 24px Manrope, sans-serif;
-  letter-spacing: -1.4px;
+  height: 100%;
+  flex-shrink: 0;
 }
 
 .brand-mark {
   display: block;
-  width: 190px;
-  height: 65px;
-  max-width: 190px;
+  width: auto;
+  height: 58px;       /* ocupa bem a altura do header de 82px */
+  max-width: 240px;
   object-fit: contain;
-  object-position: center;
+  object-position: left center;
   flex-shrink: 0;
-  visibility: visible;
-  opacity: 1;
 }
 
 .nav {
