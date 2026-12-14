@@ -5,6 +5,10 @@ import {
   CheckCircle2, Flower2, Send, Monitor
 } from 'lucide-react'
 
+import brilhakidsImg from './assets/logo_brilhakids.png'
+import wallyLogo from './assets/logo_deitada.png'
+const EMAIL = 'wallystudio00@gmail.com'
+
 const WHATSAPP = '5519987250026' // TROQUE pelo seu número com DDI e DDD, somente números.
 const INSTAGRAM = 'https://instagram.com/seuinstagram' // TROQUE pelo seu perfil.
 
@@ -13,11 +17,12 @@ const projects = [
     number: '01',
     name: 'BrilhaKids',
     type: 'Aplicativo educacional',
-    description: 'Uma experiência digital acolhedora para apoiar o desenvolvimento infantil com jogos, vídeos e atividades educativas.',
-    tags: ['Educação', 'Aplicativo', 'UI/UX'],
+    description: 'Uma experiência digital acolhedora para apoiar o desenvolvimento infantil.',
+    tags: ['Educação', 'Aplicativo'],
     style: 'project-lilac',
     symbol: '✳',
-  },
+    image: brilhakidsImg,
+    link:'https://github.com/kiragb/BrilhaKids/releases/download/v1.1.0/app-release.apk'  },
   {
     number: '02',
     name: 'Aura Beauty',
@@ -66,7 +71,6 @@ function App() {
     setSent(true)
     event.currentTarget.reset()
   }
-
 
 
   return (
@@ -133,11 +137,53 @@ function App() {
         </section>
 
         <section className="projects section-wrap" id="projetos">
-          <div className="section-heading"><div><div className="section-kicker">03 / PROJETOS SELECIONADOS</div><h2>Ideias que ganharam <span>forma.</span></h2></div><p>Uma seleção de projetos e conceitos que mostram um pouco do nosso universo criativo.</p></div>
+          <div className="section-heading"><div><div className="section-kicker">03 / PROJETOS SELECIONADOS</div><h2>Ideias que<span> ganharam forma.</span></h2></div><p>Uma seleção de projetos e conceitos que mostram um pouco do nosso universo criativo.</p></div>
           <div className="project-list">
             {projects.map(project => <article className="project-item" key={project.number}>
-              <div className={`project-visual ${project.style}`}><span className="project-visual-label">WALLYSTUDIO / CONCEPT</span><div className="project-symbol">{project.symbol}</div><div className="project-visual-name">{project.name}</div><span className="project-visual-bottom">EXPERIÊNCIAS DIGITAIS ✳</span></div>
-              <div className="project-info"><div className="project-meta"><span>{project.number} — {project.type}</span><ArrowUpRight size={19}/></div><h3>{project.name}</h3><p>{project.description}</p><div className="tag-list">{project.tags.map(tag => <span key={tag}>{tag}</span>)}</div></div>
+
+            <div className={`project-visual ${project.style}`}>
+  {project.image ? (
+    <img
+      src={project.image}
+      alt={`Projeto ${project.name}`}
+      className="project-image"
+    />
+  ) : (
+    <>
+      <span className="project-visual-label">WALLYSTUDIO / CONCEPT</span>
+      <div className="project-symbol">{project.symbol}</div>
+      <div className="project-visual-name">{project.name}</div>
+      <span className="project-visual-bottom">
+        EXPERIÊNCIAS DIGITAIS ✳
+      </span>
+    </>
+  )}
+</div>
+
+           <div className="project-info">
+  <div className="project-meta">
+    <span>{project.number} — {project.type}</span>
+    <ArrowUpRight size={19} />
+  </div>
+
+  <h3>{project.name}</h3>
+  <p>{project.description}</p>
+
+  <div className="tag-list">
+    {project.tags.map(tag => <span key={tag}>{tag}</span>)}
+  </div>
+
+  {project.link && (
+    <a
+      href={project.link}
+      className="project-download"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Baixar aplicativo <ArrowUpRight size={16} />
+    </a>
+  )}
+</div>
             </article>)}
           </div>
           <p className="project-disclaimer">* Aura Beauty e Casa do Grão são conceitos demonstrativos. BrilhaKids é um projeto autoral.</p>
@@ -150,7 +196,15 @@ function App() {
 
         <section className="contact section-wrap" id="contato">
           <div className="contact-copy"><div className="section-kicker">05 / VAMOS CONVERSAR?</div><h2>Sua próxima ideia pode <span>começar aqui.</span></h2><p>Conte um pouquinho sobre o que você está imaginando. Vamos pensar juntos em como transformar isso em uma experiência digital.</p>
-            <div className="contact-links"><a href={`https://wa.me/${WHATSAPP}`} target="_blank" rel="noreferrer"><MessageCircle size={18}/> WhatsApp <ArrowUpRight size={15}/></a><a href={INSTAGRAM} target="_blank" rel="noreferrer"><Instagram size={18}/> Instagram <ArrowUpRight size={15}/></a><a href="mailto:oi@wallystudio.br"><Mail size={18}/> E-mail <ArrowUpRight size={15}/></a></div>
+            <div className="contact-links"><a href={`https://wa.me/${WHATSAPP}`} target="_blank" rel="noreferrer"><MessageCircle size={18}/> WhatsApp <ArrowUpRight size={15}/></a><a href={INSTAGRAM} target="_blank" rel="noreferrer"><Instagram size={18}/> Instagram <ArrowUpRight size={15}/>
+            
+            </a>
+
+            <a href={`mailto:${EMAIL}`}>
+  <Mail size={18}/> E-mail <ArrowUpRight size={15}/>
+</a>
+            
+            </div>
           </div>
           <form className="contact-form" onSubmit={sendWhatsApp}>
             <h3>Vamos tirar sua ideia do papel?</h3><p>Preencha o formulário e continue a conversa pelo WhatsApp.</p>
@@ -166,7 +220,21 @@ function App() {
         </section>
       </main>
 
-      <footer className="footer"><a className="brand footer-brand" href="#inicio"><span className="brand-mark"><Flower2 size={21}/></span><span>Wally<span>Studio</span><i>.</i></span></a><p>Ideias incríveis merecem uma presença digital.</p><span>© {new Date().getFullYear()} wallystudio. Feito com criatividade.</span><a className="back-top" href="#inicio">Voltar ao topo ↑</a></footer>
+     <footer className="footer">
+  <a className="brand footer-brand" href="#inicio">
+    <img src={wallyLogo} alt="Wally Studio" />
+  </a>
+
+  <p>Ideias incríveis merecem uma presença digital.</p>
+
+  <span>
+    © {new Date().getFullYear()} wallystudio. Feito com criatividade.
+  </span>
+
+  <a className="back-top" href="#inicio">
+    Voltar ao topo ↑
+  </a>
+</footer>
     </>
   )
 }
