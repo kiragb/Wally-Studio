@@ -77,7 +77,11 @@ function App() {
     <>
       <header className="header">
         <a className="brand" href="#inicio" aria-label="Wally Studio - início" onClick={() => setMenuOpen(false)}>
-        <img src="src\assets\logo_deitada.png" alt="Logo Wally Studio" className="brand-mark" />        </a>
+       <img
+  src={wallyLogo}
+  alt="Logo Wally Studio"
+  className="brand-mark"
+/>        </a>
         <button className="menu-toggle" aria-label="Abrir menu" onClick={() => setMenuOpen(!menuOpen)}>
           {menuOpen ? <X /> : <Menu />}
         </button>
