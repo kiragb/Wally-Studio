@@ -374,18 +374,13 @@ select {
   height: 5px;
   background: var(--pink);
 }
-.intro {
-  padding-top: 70px;
-  padding-bottom: 95px;
-  border-top: 1px solid var(--line);
-}
 
 .intro-content {
   display: grid;
   grid-template-columns: 1.2fr 0.8fr;
   gap: 70px;
   align-items: center;
-  margin-top: 15px;
+  margin-top:15px;
   margin-bottom: 80px;
 }
 
@@ -1288,6 +1283,8 @@ select {
 
 .intro h2 {
   color: #44250f;
+  bottom: 90px;
+
 }
 
 .intro h2 span {
@@ -1360,5 +1357,296 @@ select {
 
   .hero-section .hero-art {
     height: 350px;
+  }
+}
+
+/* =================================
+   SEÇÃO SERVIÇOS
+================================= */
+
+.services {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 55px max(32px, calc((100vw - 1160px) / 2)) 75px;
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 10% 15%, #d9edc7 0%, transparent 40%),
+    radial-gradient(ellipse at 90% 90%, #b8dca0 0%, transparent 40%),
+    linear-gradient(120deg, #f0f6e9, #dcebd0);
+}
+
+/* Título e texto de apresentação */
+.services .section-heading {
+  margin-top: 0;
+  margin-bottom: 35px;
+  align-items: center;
+  gap: 50px;
+}
+
+.services .section-kicker {
+  font-size: 10px;
+  color: #52713d;
+}
+
+.services .section-heading h2 {
+  font-size: clamp(30px, 3.5vw, 42px);
+  line-height: 1.15;
+  letter-spacing: -1.5px;
+  margin-top: 10px;
+}
+
+.services .section-heading > p {
+  font-size: 15px;
+  line-height: 1.7;
+  max-width: 350px;
+  color: #53664b;
+  margin: 0;
+}
+
+/* Cards */
+.services .service-grid {
+  gap: 18px;
+}
+
+.services .service-card {
+  padding: 22px;
+  min-height: 220px;
+  border: 1px solid #ffffff;
+  border-radius: 16px;
+  background: #ffffffd9;
+}
+
+.services .service-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+}
+
+.services .service-card h3 {
+  font-size: 15px;
+  margin: 20px 0 8px;
+}
+
+.services .service-card p {
+  font-size: 12px;
+  line-height: 1.6;
+  color: #687363;
+}
+
+.services .service-number {
+  font-size: 10px;
+}
+
+/* Celular */
+@media (max-width: 620px) {
+  .services {
+    padding: 55px 19px;
+  }
+
+  .services .section-heading {
+    margin-bottom: 28px;
+  }
+
+  .services .section-heading h2 {
+    font-size: 31px;
+  }
+
+  .services .section-heading > p {
+    font-size: 13px;
+  }
+
+  .services .service-card {
+    padding: 16px 13px;
+    min-height: 220px;
+  }
+}
+
+
+/* SOBRE NÓS - NOVA IDENTIDADE WALLY STUDIO */
+
+.intro {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 35px max(32px, calc((100vw - 1160px) / 2)) 75px;
+
+  background:
+    radial-gradient(ellipse at 5% 15%, #fabb69 0%, transparent 35%),
+    radial-gradient(ellipse at 90% 10%, #26854a 0%, transparent 35%),
+    radial-gradient(ellipse at 80% 100%, #61839a 0%, transparent 38%),
+    linear-gradient(120deg, #e3ac54, #b7c950 55%, #199243);
+}
+
+/* Formas decorativas */
+.intro::before {
+  content: "✳";
+  position: absolute;
+  z-index: -1;
+  right: 5%;
+  top: 0;
+  font-size: 260px;
+  line-height: 1;
+  color: #ffffff75;
+  animation: introDecor 14s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+
+.intro::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  border: 35px solid #ffffff45;
+  right: 10%;
+  bottom: -190px;
+  pointer-events: none;
+}
+
+/* Identificação */
+.intro .section-kicker {
+  color: #65449b;
+  font-size: 10px;
+  letter-spacing: 2.5px;
+}
+
+/* Organização */
+.intro-content {
+  display: grid;
+  grid-template-columns: 1.15fr .85fr;
+  gap: 80px;
+  align-items: center;
+  margin-top: 38px;
+  margin-bottom: 45px;
+}
+
+/* Título */
+.intro h2 {
+  color: #30204f;
+  font: 800 clamp(40px, 4.5vw, 59px)/1.12 Manrope, sans-serif;
+  letter-spacing: -2.8px;
+  margin: 0;
+  max-width: 650px;
+}
+
+.intro h2 span {
+  display: block;
+  color: #ffffff;
+}
+
+/* Cartão de apresentação */
+.intro-side {
+  position: relative;
+  padding: 30px;
+  border: 1px solid #ffffffd9;
+  border-radius: 24px;
+  background: #ffffffa8;
+  backdrop-filter: blur(14px);
+  box-shadow: 0 15px 45px #65449b18;
+}
+
+
+
+.intro-side p {
+  color: #51446b;
+  font-size: 15px;
+  line-height: 1.9;
+  margin: 0;
+  max-width: 420px;
+}
+
+/* Linha e valores */
+.intro .values-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 13px;
+  margin: 0;
+  padding: 25px 0 0;
+  border-top: 1px solid #7656a650;
+  border-bottom: none;
+}
+
+.intro .values-row span {
+  display: inline-flex;
+  align-items: center;
+  padding: 11px 18px;
+  border: 1px solid #ffffff;
+  border-radius: 30px;
+  background: #ffffffa8;
+  color: #49336e;
+  font-size: 12px;
+  font-weight: 700;
+  transition: .3s ease;
+}
+
+.intro .values-row span:hover {
+  background: #7546c8;
+  color: white;
+  transform: translateY(-4px);
+}
+
+/* Animação */
+@keyframes introDecor {
+  from { transform: rotate(0deg) scale(1); }
+  to { transform: rotate(25deg) scale(1.1); }
+}
+
+/* Tablet */
+@media (max-width: 850px) {
+  .intro-content {
+    gap: 35px;
+  }
+
+  .intro h2 {
+    font-size: 42px;
+  }
+}
+
+/* Celular */
+@media (max-width: 620px) {
+  .intro {
+    padding: 45px 19px 60px;
+  }
+
+  .intro-content {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    margin-top: 28px;
+    margin-bottom: 45px;
+  }
+
+  .intro h2 {
+    font-size: 39px;
+    letter-spacing: -1.8px;
+  }
+
+  .intro-side {
+    padding: 22px;
+  }
+
+  .intro-side p {
+    font-size: 14px;
+  }
+
+  .intro .values-row {
+    gap: 9px;
+  }
+
+  .intro .values-row span {
+    font-size: 11px;
+    padding: 9px 13px;
+  }
+
+  .intro::before {
+    font-size: 160px;
+    right: -25px;
   }
 }
