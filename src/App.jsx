@@ -229,15 +229,11 @@ function App() {
     <img src={wallyLogo} alt="Wally Studio" />
   </a>
 
-  <p>Ideias incríveis merecem uma presença digital.</p>
-
-  <span>
-    © {new Date().getFullYear()} wallystudio. Feito com criatividade.
-  </span>
-
-  <a className="back-top" href="#inicio">
-    Voltar ao topo ↑
-  </a>
+  <div className="footer-meta">
+    <p>Ideias incríveis merecem uma presença digital.</p>
+    <span>© {new Date().getFullYear()} wallystudio. Feito com criatividade.</span>
+    <a className="back-top" href="#inicio">Voltar ao topo ↑</a>
+  </div>
 </footer>
     </>
   )
