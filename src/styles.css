@@ -2182,3 +2182,51 @@ select {
   padding-left: 6px;
 }
 }
+
+/* Compensa exatamente a altura do header sticky em todas as seções */
+section[id],
+div[id],
+.hero-section,
+.intro,
+.services,
+.projects,
+.process,
+.contact {
+  scroll-margin-top: 220px;
+}
+
+@media (max-width: 620px) {
+  section[id],
+  div[id],
+  .hero-section,
+  .intro,
+  .services,
+  .projects,
+  .process,
+  .contact {
+    scroll-margin-top: 190px;
+  }
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  height: 86px;
+}
+
+main {
+  padding-top: 86px;
+}
+
+@media (max-width: 620px) {
+  .header {
+    height: 70px;
+  }
+
+  main {
+    padding-top: 70px;
+  }
+}
